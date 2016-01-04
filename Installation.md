@@ -21,8 +21,7 @@ Compiling routine ITB.Installer.1
 Load finished successfully.
 ```
 # Run installer
-Call the Run method of the installer from the Terminal session specifying the temporary directory where install files were
-unzipped.
+Call the Run method of the installer from the Terminal session specifying the temporary directory where installation files were unzipped.
 
 ```
 ENSEMBLE>do ##class(ITB.Installer).Run("C:\Temp\ITB-master\cache")
