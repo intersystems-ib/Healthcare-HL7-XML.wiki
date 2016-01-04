@@ -1,6 +1,6 @@
 # Download installation files
-* If you have Ensemble 2014 or greater: 
-* If you have Ensemble 2013: 
+* If you have **Ensemble 2014 or greater**, use *master branch*. [Download](https://github.com/intersystems-ib/ITB/archive/master.zip)
+* If you have **Ensemble 2013**, use *mant/v2013 branch*. [Download](https://github.com/intersystems-ib/ITB/archive/mant/v2013.zip)
 
 # Unzip installation files
 Blabla
