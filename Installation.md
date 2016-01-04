@@ -7,7 +7,7 @@ Unzip downloaded file in a temporary location (e.g. *C:\Temp*).
 
 # Load installer
 1. Open an Ensemble Terminal session
-2. In the Terminal session change to your namespace (e.g. ENSEMBLE) and load the installer.
+2. In the Terminal session change to your namespace (e.g. *ENSEMBLE*) and load the installer.
 ```
 USER>zn "ENSEMBLE"
  
