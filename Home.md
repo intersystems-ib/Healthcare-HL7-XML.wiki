@@ -1,5 +1,7 @@
 # What is ITB?
-*ITB - InterSystems Tool Box* is a package of classes that can be installed in [InterSystems Ensemble](http://www.intersystems.com/our-products/ensemble/ensemble-overview/) that will allow you handle HL7 v.2.x messages in XML format.
+*ITB - InterSystems Tool Box* is a package of classes that can be installed in [InterSystems Ensemble](http://www.intersystems.com/our-products/ensemble/ensemble-overview/) that will allow you handle HL7 v.2.x messages in XML format.  
+
+Have a look at [InterSystems Developer Community](https://community.intersystems.com/) to learn about InterSystems technology, sharing solutions, and staying up-to-date on the latest developments.
 
 # HL7 v2.x in XML format
 ITB includes services and operations to handle HL7 v2.x in XML format:  
