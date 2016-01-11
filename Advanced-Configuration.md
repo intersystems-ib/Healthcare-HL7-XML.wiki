@@ -1,9 +1,9 @@
-# Lookup tables
+# Custom HL7 schemas
 Lookup tables are used to map HL7 XML group names and EnsLib.HL7.Message group names:  
 * *ITB* installation includes a lookup table for HL7 2.5 schema called *hl7_2.5*
 * Each HL7 schema used in XML format must include a lookup table with the name *hl7_[schema]*
 * For instance: if a custom HL7 schema called *CUSTOM* is used in XML format in a production, a *hl7_CUSTOM* lookup
-table must be created.
+table must be created containing all needed mappings.
 
 # Segment fields with dynamic data structures
 A segment field that has a dynamic data structure can be defined using a custom HL7 schema.  
