@@ -1,5 +1,5 @@
 # Simple Conversions
-Conversions between ER7 and XML format can be made using `ITB.HL7.Util.Convert' class.
+Conversions between ER7 and XML format can be made using `ITB.HL7.Util.Convert` class.
 
 ## ER7 to XML
 ```
