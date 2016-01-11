@@ -1,4 +1,6 @@
 * [Home](https://github.com/intersystems-ib/ITB/wiki)
 * [Installation / Upgrade](https://github.com/intersystems-ib/ITB/wiki/Installation---Upgrade)
 * [Getting Started](https://github.com/intersystems-ib/ITB/wiki/Getting-Started)
+  * [Simple Conversions](https://github.com/intersystems-ib/ITB/wiki/Getting-Started#simple-conversions)
+  * [Test Productions](https://github.com/intersystems-ib/ITB/wiki/Getting-Started#test-productions)
 * [Advanced Configuration](https://github.com/intersystems-ib/ITB/wiki/Advanced-Configuration)
