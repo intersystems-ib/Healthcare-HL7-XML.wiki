@@ -4,5 +4,5 @@
   * [Simple Conversions](https://github.com/intersystems-ib/ITB/wiki/Getting-Started#simple-conversions)
   * [Test Productions](https://github.com/intersystems-ib/ITB/wiki/Getting-Started#test-productions)
 * [Advanced](https://github.com/intersystems-ib/ITB/wiki/Advanced-Configuration)
-  * [Lookup Tables](https://github.com/intersystems-ib/ITB/wiki/Advanced-Configuration#lookup-tables)
+  * [Custom HL7 Schemas](https://github.com/intersystems-ib/ITB/wiki/Advanced-Configuration#custom-hl7-schemas)
   * [Dynamic data structures](https://github.com/intersystems-ib/ITB/wiki/Advanced-Configuration#segment-fields-with-dynamic-data-structures)
