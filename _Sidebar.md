@@ -3,4 +3,6 @@
 * [Getting Started](https://github.com/intersystems-ib/ITB/wiki/Getting-Started)
   * [Simple Conversions](https://github.com/intersystems-ib/ITB/wiki/Getting-Started#simple-conversions)
   * [Test Productions](https://github.com/intersystems-ib/ITB/wiki/Getting-Started#test-productions)
-* [Advanced Configuration](https://github.com/intersystems-ib/ITB/wiki/Advanced-Configuration)
+* [Advanced](https://github.com/intersystems-ib/ITB/wiki/Advanced-Configuration)
+  * [Lookup Tables](https://github.com/intersystems-ib/ITB/wiki/Advanced-Configuration#lookup-tables)
+  * [Dynamic data structures](https://github.com/intersystems-ib/ITB/wiki/Advanced-Configuration#segment-fields-with-dynamic-data-structures)
