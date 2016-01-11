@@ -37,3 +37,15 @@ OBX|1|ST|4|7|ABCD1234
 
 ## ITB.Production.TestXMLHL7SOAP
 * Shows how to use a WebService (Business Service) that receives an HL7 XML message as an incoming string.
+
+## ITB.Production.TestXMLHL7HTTP
+* Reads HL7 XML file, converts to EnsLib.HL7.Message and send it in XML format using HTTP.
+* Receives (loopback) the HL7 in XML format through HTTP.
+
+## ITB.Production.TestXMLHL7TCP
+* Reads HL7 XML file, converts to EnsLib.HL7.Message and send it in XML format using TCP.
+* Receives HL7 XML messages through TCP.
+
+## ITB.Production.TestXMLHL7TCPLoopback
+* Reads HL7 XML file, converts to EnsLib.HL7.Message and send it in XML format using TCP to a service in production.
+* Receives HL7 XML messages through TCP (loopback).
