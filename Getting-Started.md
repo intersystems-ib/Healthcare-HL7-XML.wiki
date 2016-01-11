@@ -28,7 +28,7 @@ OBR||2089258||1^INTERTEST||||||^S/I^S/I||||||2214^SERRANO^LAIA|||CIRC||DIGH|||||
 OBX|1|ST|4|7|ABCD1234
 ```
 # Test Productions
-Test productions are included in *ITB* to allow the developer testing the different HL7 XML components. Some of them are:
+*ITB* includes different productions in `ITB.Production.*` package which can be used to test HL7 XML components in an *Ensemble* production.  
 
 ## ITB.Production.TestXMLHL7File 
 * Reads HL7 XML file, converts to EnsLib.HL7.Message and writes an HL7 ER7 files.  
