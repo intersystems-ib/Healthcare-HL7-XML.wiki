@@ -5,8 +5,6 @@ Conversions between ER7 and XML format can be made using `ITB.HL7.Util.Convert' 
 ```
 ENSEMBLE>set er7=##class(EnsLib.HL7.Message).ImportFromFile("C:\Test\ITB\files\2.5_ORMO01.hl7", .sc)
 ENSEMBLE>set er7.DocType = er7.chooseDocType(.desc)
-ENSEMBLE>write er7.DocType
-2.5:ORM_O01
 ENSEMBLE>set xml = ##class(ITB.HL7.Util.Convert).ER7ToXML(er7,.sc)
 ENSEMBLE>write sc
 1
