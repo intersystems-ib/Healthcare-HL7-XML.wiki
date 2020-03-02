@@ -1,6 +1,9 @@
 # Download installation files
-Depending on your Ensemble version download the correct release:
-* **Ensemble 2014, 2015, 2016, 2017**: [v.2.1](https://github.com/intersystems-ib/Ensemble-HL7-XML/releases/tag/v2.1)
+Healthcare HL7 XML supports only **InterSystems IRIS For Health** and **Health Connect**.
+
+Go to [Releases](https://github.com/intersystems-ib/Healthcare-HL7-XML/releases) and download the latest version.
+
+You can still download latest **deprecated** release [v.2.1](https://github.com/intersystems-ib/healthcare-hl7-xml/releases/tag/v2.1) (*Ensemble >= 2014* compatible)
 
 # Unzip installation files
 Unzip downloaded file in a temporary location (e.g. *C:\Temp*). 
